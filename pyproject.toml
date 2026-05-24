@@ -1,5 +1,5 @@
 [project]
-name = "wefaq_administrative_operation"
+name = "custom_administrative_operation"
 authors = [
     { name = "ayah", email = "wefaq@gmial.com"}
 ]

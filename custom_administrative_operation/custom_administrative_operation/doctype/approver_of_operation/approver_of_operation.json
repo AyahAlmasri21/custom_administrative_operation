@@ -1,0 +1,94 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+    "user",
+    "user_full_name",
+    "user_order",
+    "user_approval_status",
+    "user_approval_date"
+  ],
+  "fields": [
+    {
+        "fieldname": "user",
+        "fieldtype": "Link",
+        "in_list_view": 1,
+        "label": "User",
+        "options": "User",
+        "reqd": 1
+    },
+    {
+        "fetch_from": "user.full_name",
+        "fieldname": "user_full_name",
+        "fieldtype": "Data",
+        "in_list_view": 1,
+        "label": "Full Name"
+    },
+    {
+        "allow_on_submit": 1,
+        "fieldname": "user_order",
+        "fieldtype": "Int",
+        "in_list_view": 1,
+        "label": "Order",
+        "read_only": 1
+    },
+    {
+        "allow_on_submit": 1,
+        "fieldname": "user_approval_status",
+        "fieldtype": "Select",
+        "in_list_view": 1,
+        "label": "Approval Status",
+        "options": "Pending\nApproved\nRejected",
+        "default": "Pending"    
+    },
+    {
+        "allow_on_submit": 1,
+        "fieldname": "user_approval_date",
+        "fieldtype": "Datetime",
+        "label": "Approval Date"
+    }
+  ],
+ "istable": 1,
+ "links": [],
+ "modified": "2024-08-10 18:06:18.769021",
+ "modified_by": "Administrator",
+ "module": "Custom Administrative Operation",
+ "name": "Approver Of Operation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

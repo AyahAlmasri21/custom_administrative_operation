@@ -1,4 +1,4 @@
-### Wefaq Administrative Operation
+### Custom Administrative Operation
 
 add operations with sequential approves
 
@@ -9,7 +9,7 @@ You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 ```bash
 cd $PATH_TO_YOUR_BENCH
 bench get-app $URL_OF_THIS_REPO --branch operations
-bench install-app wefaq_administrative_operation
+bench install-app custom_administrative_operation
 ```
 
 ### Contributing
@@ -17,7 +17,7 @@ bench install-app wefaq_administrative_operation
 This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
 
 ```bash
-cd apps/wefaq_administrative_operation
+cd apps/custom_administrative_operation
 pre-commit install
 ```
 
